@@ -1,6 +1,6 @@
 # FitKatori privacy policy
 
-Effective 26 December 2026
+Effective 27 December 2026
 
 FitKatori is a calorie counter and fitness app for Android by CipherxHub. What you log stays on your
 phone. The app has no account, no ads, no analytics and no tracking, and CipherxHub has no server
@@ -51,7 +51,8 @@ service.
 **Google Play:** if you share diagnostics with Google, Google may show CipherxHub crash reports from
 your phone. They contain technical details, not your log.
 
-**Children:** FitKatori is meant for adults and is not directed at children.
+**Age:** FitKatori is meant for people aged 16 and over and is not directed at children. AI estimates
+are only for people aged 18 and over, and are off if the age you enter is lower.
 
 **Not a medical device:** FitKatori gives estimates. It is not a medical device and does not
 diagnose, treat, cure, or prevent any medical condition.
