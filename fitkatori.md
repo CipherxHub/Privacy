@@ -23,7 +23,7 @@ website does.
 - **AI estimates** send the meal sentence you typed or spoke to the AI service you chose, together
   with your own API key for that service. Your log, weight and profile are not sent. That service
   handles the sentence under its own privacy policy and may, mostly on free plans, use it to improve
-  its products. Your key is stored encrypted on your phone and is not part of a backup.
+  its products. Some services, such as OpenRouter, pass it on to the company behind the model. Your key is stored encrypted on your phone and is not part of a backup.
 
 **Steps:** if you turn on step counting, Google Play services on your phone count your steps, or the
 phone's own step counter does. FitKatori saves the number of steps per day on your phone and sends
