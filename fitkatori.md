@@ -52,7 +52,7 @@ service.
 your phone. They contain technical details, not your log.
 
 **Age:** FitKatori is meant for people aged 16 and over and is not directed at children. AI estimates
-are only for people aged 18 and over, and are off if the age you enter is lower.
+are only for people aged 18 and over, and the app asks you to confirm that before you use them.
 
 **Not a medical device:** FitKatori gives estimates. It is not a medical device and does not
 diagnose, treat, cure, or prevent any medical condition.
